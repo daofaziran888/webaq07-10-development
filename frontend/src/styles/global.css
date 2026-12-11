@@ -253,6 +253,18 @@ h2 {
 }
 .status-legend { display: flex; flex-wrap: wrap; gap: 12px; margin: 0 0 10px; font-size: 12px; color: var(--muted); }
 .legend-item { background: #eef2f7; border-radius: 999px; padding: 2px 10px; }
+/* 校样转交与准印办理 */
+.panel { margin-top: 18px; border: 1px solid var(--border); border-radius: 10px; background: #fff; padding: 14px 16px; }
+.panel h3 { margin: 0 0 10px; font-size: 15px; color: #344e40; }
+.panel-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; }
+.panel-head h3 { margin: 0; }
+.panel .table-scroll { border-radius: 8px; }
+.panel .filter-bar { margin: 0 0 12px; }
+.identity-bar { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.identity-group { color: var(--muted); font-size: 13px; }
+.action-message { border-radius: 8px; padding: 10px 12px; font-size: 13px; border: 1px solid var(--border); }
+.action-message.ok { background: #ecfdf3; border-color: #abefc6; color: #067647; }
+.action-message.fail { background: #fef3f2; border-color: #fecdca; color: #b42318; }
 /* 跨模块数据流面板 */
 .cross-module-panel { margin-top: 20px; border: 1px solid var(--border); border-radius: 10px; background: #fff; overflow: hidden; }
 .panel-header { display: flex; justify-content: space-between; align-items: center; padding: 14px 18px; background: #e6ede7; cursor: pointer; user-select: none; }
